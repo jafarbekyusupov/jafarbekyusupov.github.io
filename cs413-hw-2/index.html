@@ -37,8 +37,14 @@
     h3 { font-size: 1.1rem; margin: 2rem 0 0.4rem; color: #c5d6a8; }
     .byline {
       font-family: 'JetBrains Mono', monospace; font-size: 12px; color: #8b917f;
-      margin-bottom: 2.5rem;
+      margin-bottom: 1rem;
     }
+    .note {
+      font-family: 'JetBrains Mono', monospace; font-size: 13px; color: #c5d6a8;
+      border: 1px solid #3f4a32; border-left: 3px solid #8aab5a; border-radius: 6px;
+      background: #20271b; padding: 0.6rem 0.9rem; margin-bottom: 2.5rem;
+    }
+    .note a { color: #a9c77c; }
     p, li { margin: 0 0 1.1rem; }
     a { color: #a9c77c; word-break: break-word; }
     strong { color: #eef0e6; }
@@ -61,6 +67,7 @@
     <a class="back" href="/">&larr; jafarbekyusupov.com</a>
     <h1>Simulating Real Motor Behavior</h1>
 <p class="byline">Ja'farbek Yusupov &middot; December 2026</p>
+<p class="note">Also published on <a href="https://habr.com/en/articles/1126418/">Habr</a> &rarr;</p>
 <p>DC motor. The classic textbook example of turning electrical energy into motion: current flows through a coil sitting between magnets, which makes the shaft spin. Its whole behavior fits into two equations: one electrical and one mechanical. So with a model this simple you might expect the simulation to behave exactly like the real motor, right? Well, not quite.</p>
 <p>When I fitted a simple model to my robot's wheel motors, one of its parameters came out with a value that made no physical sense, and tracing the reason for that took me through the robot's software, electronics and mechanics. This turned out to be a small example of a bigger challenge in robotics: making a simulated motor behave like a real one.</p>
 <h2>Why simulated motors matter</h2>
